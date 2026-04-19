@@ -1,5 +1,3 @@
-# 🚀 Getting Started
-
 ## Prerequisites
 
 * Java 17+
